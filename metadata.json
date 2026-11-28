@@ -1,0 +1,6 @@
+{
+  "name": "Just Luxury Services",
+  "description": "Custom home, office, and fleet security and automation that runs on your own hardware, offline by default.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

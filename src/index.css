@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-background: #0c0d0f;
+  --color-foreground: #ece7df;
+  --color-card: #141619;
+  --color-card-foreground: #ece7df;
+  --color-popover: #141619;
+  --color-popover-foreground: #ece7df;
+  --color-primary: #c9a96e;
+  --color-primary-foreground: #0c0d0f;
+  --color-secondary: #1b1e22;
+  --color-secondary-foreground: #ece7df;
+  --color-muted: #1b1e22;
+  --color-muted-foreground: #9a958d;
+  --color-accent: #10213b;
+  --color-accent-foreground: #ece7df;
+  --color-destructive: #d4574b;
+  --color-border: rgba(236, 231, 223, 0.1);
+  --color-input: rgba(236, 231, 223, 0.15);
+  --color-ring: #c9a96e;
+  --color-brass: #c9a96e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    background-color: #0c0d0f;
+    color: #ece7df;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #0c0d0f;
+    color: #ece7df;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c9a96e;
+    outline-offset: 2px;
+  }
+}
