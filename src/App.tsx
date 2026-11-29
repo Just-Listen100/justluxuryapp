@@ -1,16 +1,16 @@
 import {RouterProvider, useRouter} from './components/RouterContext';
 import {SiteFooter} from './components/SiteFooter';
 import {SiteHeader} from './components/SiteHeader';
+import {ContactPage} from './pages/ContactPage';
 import {HomePage} from './pages/HomePage';
 import {
   AboutPage,
   ConsultationPage,
-  ContactPage,
   FaqPage,
   FleetPage,
   OfficesPage,
   PricingPage,
-  SystemsPage,
+  SystemPage,
 } from './pages/SubPages';
 
 function AppRoutes() {
@@ -18,7 +18,7 @@ function AppRoutes() {
 
   switch (pathname) {
     case '/systems':
-      return <SystemsPage />;
+      return <SystemPage />;
     case '/fleet':
       return <FleetPage />;
     case '/offices':
