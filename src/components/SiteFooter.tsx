@@ -12,12 +12,23 @@ export function SiteFooter() {
           <p className="text-sm leading-relaxed text-muted-foreground">
             Your hardware. Your keys. Nothing that phones home.
           </p>
-          <a
-            href="mailto:lamisonj19@gmail.com"
-            className="w-fit text-sm text-brass underline-offset-4 hover:underline"
-          >
-            lamisonj19@gmail.com
-          </a>
+          <div className="flex flex-col gap-2 text-sm">
+            <a
+              href="tel:+15103477135"
+              className="w-fit text-brass underline-offset-4 hover:underline"
+            >
+              (510) 347-7135
+            </a>
+            <a
+              href="mailto:jlam@justluxuryservices.com"
+              className="w-fit text-brass underline-offset-4 hover:underline"
+            >
+              jlam@justluxuryservices.com
+            </a>
+            <p className="text-muted-foreground">
+              249 W Jackson St, Unit #3051, Hayward, CA 94544
+            </p>
+          </div>
         </div>
 
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-16 gap-y-3 text-sm">
