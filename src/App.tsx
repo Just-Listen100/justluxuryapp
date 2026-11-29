@@ -10,7 +10,7 @@ import {
   FleetPage,
   OfficesPage,
   PricingPage,
-  SystemPage,
+  SystemsPage,
 } from './pages/SubPages';
 
 function AppRoutes() {
@@ -18,7 +18,7 @@ function AppRoutes() {
 
   switch (pathname) {
     case '/systems':
-      return <SystemPage />;
+      return <SystemsPage />;
     case '/fleet':
       return <FleetPage />;
     case '/offices':
